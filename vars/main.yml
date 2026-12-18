@@ -16,6 +16,7 @@
 
 _kube_kubectl_version: "{{ __kube_kubectl_version[kube_release] }}"
 __kube_kubectl_version:
+  "1.38": 1.38.0
   "1.37": 1.37.4
   "1.36": 1.36.8
   "1.35": 1.35.12
